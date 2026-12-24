@@ -1,0 +1,13 @@
+[package]
+name = "soundmimic-horizon-port"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Portable Rust gameplay/audio core for a Horizon port of SoundMimic"
+
+[lib]
+name = "soundmimic_horizon_port"
+path = "src/lib.rs"
+
+[features]
+default = []
